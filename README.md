@@ -6,6 +6,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+AI%2FML+Projects;Exploring+Machine+Learning;Python+%7C+TensorFlow+%7C+Scikit-learn;Learning+by+Building" alt="Typing SVG" />
 
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:payalsaini3109@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/payal3109)
 
 </div>
