@@ -82,8 +82,6 @@ A project focused on analysing scheduling requirements and supporting timetable 
 ---
 
 ## 🤝 Let's Connect
-
-- **LinkedIn:** [linkedin.com/in/payal-saini-270a63311](https://linkedin.com/in/payal-saini-270a63311/)
 - **GitHub:** [github.com/payal3109](https://github.com/payal3109)
 
 <div align="center">
