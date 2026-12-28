@@ -19,7 +19,7 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/payal-saini-270a63311/">
+  <a href="https://www.linkedin.com/in/payal-saini-271357459yh">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/payal3109">
