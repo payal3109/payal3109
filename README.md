@@ -66,20 +66,6 @@ A machine-learning project designed to estimate placement outcomes and support c
 ### 🗓️ AI College Timetable Optimization
 A project focused on analysing scheduling requirements and supporting timetable generation and optimization.
 
----
-
-## 📈 GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=payal3109&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=payal3109&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=payal3109&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 - **GitHub:** [github.com/payal3109](https://github.com/payal3109)
